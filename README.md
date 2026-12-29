@@ -12,7 +12,7 @@
 |---|---|---|---|
 | 01 | [تحليل أداء الطلاب](./01-student-performance-eda/) | Python، Pandas، Matplotlib، Seaborn | مكتمل |
 | 02 | [تحليل مبيعات متجر إلكتروني](./02-E-Commerce-Sales-Analysis/) | Python، Pandas، Matplotlib، Seaborn | مكتمل |
-| 03 | [تحليل سلوك العملاء](./03-customer-behavior-analysis/) | Python، Pandas، Matplotlib، Seaborn | قيد الاستكمال / تنظيف وفحص |
+| 03 | [تحليل سلوك العملاء](./03-Customer-Behavior-Analysis/) | Python، Pandas، Matplotlib، Seaborn | قيد الاستكمال / تنظيف وفحص |
 
 ## نبذة عن المشاريع
 
@@ -42,7 +42,7 @@
 - تلخيص المتغيرات الرقمية والفئوية وتحديد خصائص المعرفات والفئات.
 - مقارنة سلوك العملاء المستمرين والمنسحبين (`churn`) ومؤشرات التفاعل.
 
-للاطلاع على تفاصيل المشروع ومنهجية العمل، انتقل إلى [ملف شرح مشروع تحليل سلوك العملاء](./03-customer-behavior-analysis/README.md).
+للاطلاع على تفاصيل المشروع ومنهجية العمل، انتقل إلى [ملف شرح مشروع تحليل سلوك العملاء](./03-Customer-Behavior-Analysis/README.md).
 
 ## الأدوات والتقنيات
 
@@ -70,8 +70,7 @@ data-analysis-portfolio/
 │   └── Sales/
 │       └── ملفات المبيعات الشهرية
 │
-└── 03-customer-behavior-analysis/
+└── 03-Customer-Behavior-Analysis/
     ├── README.md
-    ├── README_INTERNAL.md
-    ├── customer_behaviour.csv
-    └── customer_behavior.ipynb
+    ├── Milky_Customer-Behavior.ipynb
+    └── customer_behaviour.csv
