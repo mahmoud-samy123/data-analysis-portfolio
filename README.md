@@ -12,6 +12,7 @@
 |---|---|---|---|
 | 01 | [تحليل أداء الطلاب](./01-student-performance-eda/) | Python، Pandas، Matplotlib، Seaborn | مكتمل |
 | 02 | [تحليل مبيعات متجر إلكتروني](./02-E-Commerce-Sales-Analysis/) | Python، Pandas، Matplotlib، Seaborn | مكتمل |
+| 03 | [تحليل سلوك العملاء](./03-customer-behavior-analysis/) | Python، Pandas، Matplotlib، Seaborn | قيد الاستكمال / تنظيف وفحص |
 
 ## نبذة عن المشاريع
 
@@ -31,6 +32,17 @@
 - ما أوقات الطلب التي ارتبطت بأعلى إجمالي للمبيعات؟
 
 للاطلاع على خطوات التحليل والنتائج وطريقة تشغيل المشروع، انتقل إلى [ملف شرح مشروع مبيعات المتجر الإلكتروني](./02-E-Commerce-Sales-Analysis/README.md).
+
+### 03. تحليل سلوك العملاء
+
+مشروع لاستكشاف وتنظيف بيانات سلوك عملاء التجارة الإلكترونية (`3,333` مستخدم و`20` متغيرًا) لفهم التفاعل، وأنماط الطلبات، ومكالمات خدمة العملاء، وعوامل التسرب (`churn`).
+
+ومن أبرز المحاور التي يتناولها المشروع:
+- فحص جودة البيانات ومعالجة الفواصل غير القياسية والكسور العشرية المكتوبة بالفاصلة (`,`).
+- تلخيص المتغيرات الرقمية والفئوية وتحديد خصائص المعرفات والفئات.
+- مقارنة سلوك العملاء المستمرين والمنسحبين (`churn`) ومؤشرات التفاعل.
+
+للاطلاع على تفاصيل المشروع ومنهجية العمل، انتقل إلى [ملف شرح مشروع تحليل سلوك العملاء](./03-customer-behavior-analysis/README.md).
 
 ## الأدوات والتقنيات
 
@@ -52,8 +64,14 @@ data-analysis-portfolio/
 │   ├── StudentsPerformance.csv
 │   └── student.ipynb
 │
-└── 02-E-Commerce-Sales-Analysis/
+├── 02-E-Commerce-Sales-Analysis/
+│   ├── README.md
+│   ├── Milky E-Commerce Sales.ipynb
+│   └── Sales/
+│       └── ملفات المبيعات الشهرية
+│
+└── 03-customer-behavior-analysis/
     ├── README.md
-    ├── Milky E-Commerce Sales.ipynb
-    └── Sales/
-        └── ملفات المبيعات الشهرية
+    ├── README_INTERNAL.md
+    ├── customer_behaviour.csv
+    └── customer_behavior.ipynb
