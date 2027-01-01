@@ -1,85 +1,41 @@
-معرض أعمال تحليل البيانات
+معرض أعمال تحليل البيانات | Data Analysis Portfolio
 مرحبًا بك في معرض أعمالي في تحليل البيانات.
+Welcome to my Data Analysis Portfolio.
 
-يضم هذا المستودع مجموعة من المشاريع التطبيقية التي أستخدم فيها لغة Python ومكتبات تحليل البيانات لاستكشاف مجموعات البيانات، وفهم الأنماط والعلاقات، واستخلاص النتائج وعرضها باستخدام الرسوم البيانية.
-المشاريع
-رقم	المشروع	الأدوات المستخدمة	الحالة
-01	[تحليل أداء الطلاب](./01-student-performance-eda/)	Python، Pandas، Matplotlib، Seaborn	مكتمل
-02	[تحليل مبيعات متجر إلكتروني](./02-E-Commerce-Sales-Analysis/)	Python، Pandas، Matplotlib، Seaborn	مكتمل
-03	[تحليل سلوك العملاء](./03-Customer-Behavior-Analysis/)	Python، Pandas، Matplotlib، Seaborn	قيد الاستكمال / تنظيف وفحص
-04	[Marketing Company Analysis](./04-Marketing-Company-Analysis/)	Python، Pandas، Seaborn	جاهز للإضافة
-05	[Bank Marketing Analysis](./05-Bank-Marketing-Analysis/)	سيتم تحديدها بعد استكمال المشروع	قيد الإضافة
-06	[Car Sales Analytics](./06-Car-Sales-Analytics/)	سيتم تحديدها بعد استكمال المشروع	قيد الإضافة
-نبذة عن المشاريع
-01. تحليل أداء الطلاب
-مشروع لاستكشاف بيانات أداء الطلاب وتحليلها بهدف فهم البيانات واكتشاف الأنماط والعلاقات التي قد تساعد على تفسير اختلاف الأداء.
-
-يمكنك الاطلاع على تفاصيل المشروع من خلال [ملف الشرح الخاص بالمشروع](./01-student-performance-eda/README.md).
-02. تحليل مبيعات متجر إلكتروني
-مشروع لتحليل بيانات مبيعات متجر إلكتروني خلال عام 2019. يتضمن دمج ملفات المبيعات الشهرية، وفحص البيانات وتنظيفها، ثم تحليل المبيعات حسب الشهر والمدينة والمنتج ووقت الطلب.
-
-ومن أبرز الأسئلة التي يتناولها المشروع:
-- كيف تختلف قيمة المبيعات من شهر إلى آخر؟
-- ما المدن التي سجلت أعلى إجمالي للمبيعات؟
-- ما المنتجات الأكثر طلبًا من حيث الكمية؟
-- ما أوقات الطلب التي ارتبطت بأعلى إجمالي للمبيعات؟
-للاطلاع على خطوات التحليل والنتائج وطريقة تشغيل المشروع، انتقل إلى [ملف شرح مشروع مبيعات المتجر الإلكتروني](./02-E-Commerce-Sales-Analysis/README.md).
-03. تحليل سلوك العملاء
-مشروع لاستكشاف وتنظيف بيانات سلوك عملاء التجارة الإلكترونية (3,333 مستخدم و`20` متغيرًا) لفهم التفاعل، وأنماط الطلبات، ومكالمات خدمة العملاء، وعوامل التسرب (churn).
-
-ومن أبرز المحاور التي يتناولها المشروع:
-- فحص جودة البيانات ومعالجة الفواصل غير القياسية والكسور العشرية المكتوبة بالفاصلة (,).
-- تلخيص المتغيرات الرقمية والفئوية وتحديد خصائص المعرفات والفئات.
-- مقارنة سلوك العملاء المستمرين والمنسحبين (churn) ومؤشرات التفاعل.
-للاطلاع على تفاصيل المشروع ومنهجية العمل، انتقل إلى [ملف شرح مشروع تحليل سلوك العملاء](./03-Customer-Behavior-Analysis/README.md).
+يضم هذا المستودع مشاريع عملية باستخدام Python وأدوات تحليل البيانات.
+المشاريع | Projects
+رقم	اسم المشروع بالعربي	Project Name in English
+01	[تحليل أداء الطلاب](./01-student-performance-eda/)	[Student Performance Analysis](./01-student-performance-eda/)
+02	[تحليل مبيعات متجر إلكتروني](./02-E-Commerce-Sales-Analysis/)	[E-Commerce Sales Analysis](./02-E-Commerce-Sales-Analysis/)
+03	[تحليل سلوك العملاء](./03-Customer-Behavior-Analysis/)	[Customer Behavior Analysis](./03-Customer-Behavior-Analysis/)
+04	[تحليل أداء التسويق الإعلاني](./04-Marketing-Company-Analysis/)	[Marketing Company Analysis](./04-Marketing-Company-Analysis/)
+05	[تحليل حملات التسويق المصرفي](./05-Bank-Marketing-Analysis/)	[Bank Marketing Analysis](./05-Bank-Marketing-Analysis/)
+06	[تحليل مبيعات السيارات](./06-Car-Sales-Analytics/)	[Car Sales Analytics](./06-Car-Sales-Analytics/)
+نبذة مختصرة | Overview
+01. Student Performance Analysis
+استكشاف بيانات أداء الطلاب وفهم الأنماط والعلاقات المرتبطة بالنتائج الدراسية.
+02. E-Commerce Sales Analysis
+تحليل مبيعات متجر إلكتروني، ومقارنة المبيعات حسب الوقت والمدينة والمنتج.
+03. Customer Behavior Analysis
+استكشاف بيانات العملاء وتحليل أنماط التفاعل والطلبات ومؤشرات تسرب العملاء.
 04. Marketing Company Analysis
-مشروع لاستكشاف بيانات ظهور الإعلانات والنقر عليها، وتحليل معدل النقر إلى الظهور (CTR) ومقارنة التفاعل بين الفئات العمرية والجنس وحالة تسجيل الدخول.
-
-يركز المشروع على:
-- فحص بيانات مرات ظهور الإعلانات (Impressions) والنقرات (Clicks).
-- إنشاء فئات عمرية ومقارنة أنماط التفاعل بينها.
-- حساب معدل النقر إلى الظهور (CTR) وتحليل توزيعه.
-- استكشاف خصائص المستخدمين الذين نقروا على الإعلانات.
-للاطلاع على تفاصيل المشروع، انتقل إلى [ملف شرح Marketing Company Analysis](./04-Marketing-Company-Analysis/README.md).
+تحليل مرات ظهور الإعلانات والنقرات ومعدل النقر إلى الظهور (CTR)، ومقارنة التفاعل بين الفئات العمرية والجنس وحالة تسجيل الدخول.
 05. Bank Marketing Analysis
-مشروع قيد الإضافة إلى المعرض. ستتم إضافة وصف البيانات وخطوات التحليل والنتائج بعد تجهيز ملفات المشروع.
+مشروع قيد الإضافة. ستتم إضافة تفاصيل البيانات والتحليل بعد تجهيز المشروع.
 06. Car Sales Analytics
-مشروع قيد الإضافة إلى المعرض. ستتم إضافة وصف البيانات وخطوات التحليل والنتائج بعد تجهيز ملفات المشروع.
-الأدوات والتقنيات
-- Python: لغة البرمجة المستخدمة في تنفيذ التحليلات.
-- Pandas: قراءة البيانات وتنظيفها ومعالجتها وتحليلها.
-- Matplotlib: إنشاء الرسوم البيانية.
-- Seaborn: تصميم تصورات بيانية تساعد على فهم النتائج.
-- Jupyter Notebook: كتابة الأكواد وتنفيذ التحليل خطوة بخطوة.
-تنظيم المستودع
+مشروع قيد الإضافة. ستتم إضافة تفاصيل البيانات والتحليل بعد تجهيز المشروع.
+الأدوات والتقنيات | Tools & Technologies
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+هيكل المستودع | Repository Structure
 data-analysis-portfolio/
-│
 ├── README.md
-│
 ├── 01-student-performance-eda/
-│   ├── README.md
-│   ├── StudentsPerformance.csv
-│   └── student.ipynb
-│
 ├── 02-E-Commerce-Sales-Analysis/
-│   ├── README.md
-│   ├── Milky E-Commerce Sales.ipynb
-│   └── Sales/
-│       └── ملفات المبيعات الشهرية
-│
 ├── 03-Customer-Behavior-Analysis/
-│   ├── README.md
-│   ├── README_INTERNAL.md
-│   ├── customer_behaviour.csv
-│   └── customer_behavior.ipynb
-│
 ├── 04-Marketing-Company-Analysis/
-│   ├── README.md
-│   ├── milky_marking_company.ipynb
-│   └── nyt1.csv
-│
 ├── 05-Bank-Marketing-Analysis/
-│   └── (سيتم إضافة ملفات المشروع لاحقًا)
-│
 └── 06-Car-Sales-Analytics/
-    └── (سيتم إضافة ملفات المشروع لاحقًا)
